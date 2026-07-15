@@ -1,0 +1,38 @@
+{
+  "id": "pet-life",
+  "name": "Pet Life — забота о питомцах",
+  "short_name": "Pet Life",
+  "description": "Питомцы, здоровье, кормление, напоминания и цифровые ветпаспорта в одном месте.",
+  "lang": "ru",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone", "minimal-ui"],
+  "orientation": "portrait-primary",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "categories": ["lifestyle", "medical", "utilities"],
+  "icons": [
+    {
+      "src": "./assets/pet-life-icon.png",
+      "sizes": "1254x1254",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Паспорт",
+      "short_name": "Паспорт",
+      "url": "./?open=passport",
+      "icons": [{ "src": "./assets/pet-life-icon.png", "sizes": "1254x1254", "type": "image/png" }]
+    },
+    {
+      "name": "Добавить запись",
+      "short_name": "Добавить",
+      "url": "./?open=add",
+      "icons": [{ "src": "./assets/pet-life-icon.png", "sizes": "1254x1254", "type": "image/png" }]
+    }
+  ]
+}
